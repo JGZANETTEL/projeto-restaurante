@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@layer base {
+  :root {
+  /* Fundo levemente frio para parecer mais tecnológico */
+  --background: 240 10% 3.9%;
+  --foreground: 0 0% 98%;
+  
+  /* Roxo Principal (Vibrante) */
+  --primary: 270 70% 60%; 
+  --primary-foreground: 0 0% 98%;
+
+  /* Roxo Secundário/Escuro */
+  --secondary: 240 4.8% 15.9%;
+  --secondary-foreground: 0 0% 98%;
+
+  /* Acento em Ciano para o contraste tecnológico */
+  --accent: 190 90% 50%; 
+  --accent-foreground: 240 5.9% 10%;
+
+  --card: 240 10% 3.9%;
+  --card-foreground: 0 0% 98%;
+  --border: 240 3.7% 15.9%;
+  --input: 240 3.7% 15.9%;
+  --ring: 270 70% 60%;
+}
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
